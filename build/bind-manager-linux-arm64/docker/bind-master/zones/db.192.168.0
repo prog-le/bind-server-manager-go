@@ -1,0 +1,18 @@
+; 反向区文件 — 192.168.0.0/24
+;
+$TTL    604800
+
+@       IN      SOA     ns1.example.com. admin.example.com. (
+                    2026043001    ; Serial
+                    7200          ; Refresh
+                    3600          ; Retry
+                    1209600       ; Expire
+                    3600          ; Minimum
+)
+
+@       IN      NS      ns1.example.com.
+@       IN      NS      ns2.example.com.
+
+10      IN      PTR     ns1.example.com.
+20      IN      PTR     mail.example.com.
+30      IN      PTR     api.example.com.

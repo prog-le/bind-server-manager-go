@@ -1,0 +1,14 @@
+//
+// 本地 Zone 声明
+// 后续管理平台将动态管理此文件
+//
+
+zone "example.com" {
+    type master;
+    file "/etc/bind/zones/db.example.com";
+};
+
+zone "0.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/bind/zones/db.192.168.0";
+};

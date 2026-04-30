@@ -1,0 +1,16 @@
+//
+// Slave Zone 声明
+// 作为 Master 的从服务器
+//
+
+zone "example.com" {
+    type slave;
+    file "/var/cache/bind/db.example.com";
+    masters { 172.20.0.2; };   // Master IP
+};
+
+zone "0.168.192.in-addr.arpa" {
+    type slave;
+    file "/var/cache/bind/db.192.168.0";
+    masters { 172.20.0.2; };   // Master IP
+};
