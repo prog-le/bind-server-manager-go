@@ -8,7 +8,7 @@ A web-based BIND DNS management platform with a **Go backend** and **React front
 
 > Built for operators who need to manage BIND9 at scale through a web interface instead of SSHing into servers and editing zone files by hand.
 
-![Dashboard](https://via.placeholder.com/800x400?text=BIND+Server+Manager+Dashboard)
+![Dashboard](assets/images/dashboard.png)
 
 ## Features
 
@@ -18,11 +18,15 @@ A web-based BIND DNS management platform with a **Go backend** and **React front
 - Forward zones with configurable forwarders and policy (only/first)
 - Automatic NS record generation with glue A records for in-zone targets
 
+![Zone Management](assets/images/zone-management.png)
+
 ### BIND Integration
 - Automatic zone file generation with proper BIND syntax
 - Remote `named-checkzone` validation via SSH before reload
 - Zone registration via `rndc reconfig` — no manual `named.conf` editing
 - Automatic zone file sync on every record change
+
+![DNS Server Status](assets/images/dns-server-status.png)
 
 ### Validation & Compliance
 - RFC 1035 label length checks (63 chars per label, 253 total)
@@ -36,10 +40,14 @@ A web-based BIND DNS management platform with a **Go backend** and **React front
 - Permission-gated UI — `audit_admin` sees a read-only interface
 - Full audit logging with operation history
 
+![User Management](assets/images/user-management.png)
+
 ### Operations
 - Real-time BIND master/slave health monitoring (auto-polling every 15s)
 - Server status dashboard
 - System settings page (server config, password change, system parameters)
+
+![System Settings](assets/images/system-settings.png)
 
 ## Quick Start
 

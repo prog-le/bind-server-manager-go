@@ -6,6 +6,8 @@
 
 基于 **Go + React** 的 Web 端 BIND DNS 管理平台。通过现代 Web 界面管理 Zone、DNS 记录和权威名称服务器，无需手动编辑区文件或 SSH 登录服务器。
 
+![仪表盘](assets/images/dashboard.png)
+
 ## 功能特性
 
 ### Zone 与记录管理
@@ -14,11 +16,15 @@
 - **转发 Zone（Forward Zone）**：配置转发目标和策略（only/first）
 - 自动生成 NS 记录，同 zone NS 目标自动补 Glue A 记录
 
+![Zone 管理](assets/images/zone-management.png)
+
 ### BIND 深度集成
 - 自动生成标准 BIND 区文件
 - 通过 SSH 远程执行 `named-checkzone` 语法校验
 - 通过 `rndc reconfig` 自动注册 Zone——无需手动编辑 `named.conf`
 - 记录变更时自动同步区文件并 reload
+
+![DNS 服务器状态](assets/images/dns-server-status.png)
 
 ### 合规校验
 - RFC 1035 域名标签长度检查（标签 ≤ 63 字符，总长 ≤ 253）
@@ -32,11 +38,15 @@
 - **审计管理员（audit_admin）**：只读权限，可查看审计日志
 - 角色感知的前端 UI——`audit_admin` 看不到任何操作按钮
 
+![用户管理](assets/images/user-management.png)
+
 ### 运维能力
 - 实时 BIND Master/Slave 健康监控（每 15 秒自动轮询）
 - 服务器状态仪表盘
 - 系统设置页面（服务器 SSH 配置、密码修改、系统参数）
 - 完整操作审计日志
+
+![系统设置](assets/images/system-settings.png)
 
 ## 快速开始
 
