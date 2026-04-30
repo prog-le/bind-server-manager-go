@@ -29,6 +29,11 @@ Thumbs.db
 
 # ── Build ──
 bin/
+build/
 
 # ── Build ├─
+backend/server
 backend/web/
+
+# ── TypeScript ──
+*.tsbuildinfo
